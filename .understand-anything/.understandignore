@@ -1,0 +1,48 @@
+# Scope: NÚCLEO/engine do llm_wiki (guia de reconstrução — conceitos/cores)
+# Testes INCLUÍDOS por escolha do usuário.
+# Mantém: src/lib, src/stores, src/commands, src/types, src/App.tsx, src/main.tsx,
+#         src-tauri/src, mcp-server/src, README.md, ARCHITECTURE-STATUS.md, llm-wiki.md, package.json
+
+# --- ruído de build/deps (defaults reforçados) ---
+node_modules/
+dist/
+target/
+.git/
+.understand-anything/
+.tokensave/
+.claude/
+.github/
+.obsidian/
+
+# --- UI e assets (fora do escopo núcleo) ---
+src/components/
+src/assets/
+src/test-helpers/
+src/i18n/
+src/index.css
+src/vite-env.d.ts
+
+# --- extensão de browser (fora do escopo) ---
+extension/
+
+# --- READMEs traduzidos (mantém só o inglês) ---
+README_CN.md
+README_JA.md
+README_KO.md
+
+# --- backend Rust: mantém apenas o código-fonte ---
+src-tauri/target/
+src-tauri/gen/
+src-tauri/icons/
+src-tauri/capabilities/
+
+# --- misc raiz ---
+scripts/
+plans/
+assets/
+logo.jpg
+components.json
+package-lock.json
+index.html
+tsconfig.node.json
+tsconfig.app.json

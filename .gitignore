@@ -49,3 +49,9 @@ pnpm-debug.log*
 # Brainstorm assets (not tracked in source control)
 .superpowers/
 .claude/
+
+# Local analysis caches (not tracked)
+.tokensave/
+.understand-anything/.trash-*/
+.understand-anything/fingerprints.json
+.understand-anything/intermediate/
